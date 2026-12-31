@@ -10,15 +10,15 @@
     "mcp",
     "whiteboard"
   ],
-  "homepage": "https://github.com/Stormix/sidecanvas#readme",
+  "homepage": "https://github.com/stormixlabs/sidecanvas#readme",
   "bugs": {
-    "url": "https://github.com/Stormix/sidecanvas/issues"
+    "url": "https://github.com/stormixlabs/sidecanvas/issues"
   },
   "license": "AGPL-3.0-only",
   "author": "Stormix",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Stormix/sidecanvas.git"
+    "url": "git+https://github.com/stormixlabs/sidecanvas.git"
   },
   "bin": {
     "sidecanvas": "dist/cli/index.js"

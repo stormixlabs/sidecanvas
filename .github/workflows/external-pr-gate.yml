@@ -25,7 +25,7 @@ concurrency:
 jobs:
   gate:
     name: Planned issue and review note
-    if: github.repository_owner == 'Stormix' && github.event_name != 'schedule'
+    if: github.repository_owner == 'stormixlabs' && github.event_name != 'schedule'
     runs-on: ubuntu-latest
     steps:
       - name: Check planned issue and review note
@@ -94,7 +94,7 @@ jobs:
 
   close-unreviewed:
     name: Close PRs left unreviewed
-    if: github.repository_owner == 'Stormix' && github.event_name == 'schedule'
+    if: github.repository_owner == 'stormixlabs' && github.event_name == 'schedule'
     runs-on: ubuntu-latest
     steps:
       - name: Close PRs left unreviewed

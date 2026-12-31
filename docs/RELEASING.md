@@ -32,7 +32,7 @@ npx -y --package="file:/absolute/path/to/dist/npm/sidecanvas.tgz" sidecanvas --v
 
 ### Publish and verify 0.1.0
 
-Once the owner approves the public release, make `Stormix/sidecanvas` public on GitHub. Enable two-factor authentication on npm. Check availability with `npm view sidecanvas`. An `E404` means the registry has no visible package under that name. Other failures need investigation.
+Once the owner approves the public release, make `stormixlabs/sidecanvas` public on GitHub. Enable two-factor authentication on npm. Check availability with `npm view sidecanvas`. An `E404` means the registry has no visible package under that name. Other failures need investigation.
 
 Run the following in the workspace root and complete npm's authentication prompts directly.
 
@@ -47,10 +47,10 @@ The manual publish has no CI provenance. Confirm `npx -y sidecanvas@0.1.0 --vers
 
 ### Enable automated releases
 
-1. Configure npm trusted publishing for `Stormix/sidecanvas` and workflow `release.yml` with no environment. Use the package settings or a recent npm CLI with the following commands.
+1. Configure npm trusted publishing for `stormixlabs/sidecanvas` and workflow `release.yml` with no environment. Use the package settings or a recent npm CLI with the following commands.
 
    ```sh
-   npm trust github sidecanvas --file release.yml --repo Stormix/sidecanvas --allow-publish
+   npm trust github sidecanvas --file release.yml --repo stormixlabs/sidecanvas --allow-publish
    npm trust list sidecanvas
    ```
 
@@ -85,5 +85,5 @@ Verify the new version with `npm view sidecanvas@X.Y.Z`, check the provenance ba
 ## Recovery
 
 - If publishing fails after tagging, check whether npm already has that version before retrying. For a transient failure, rerun the failed publish job against the original tag. A code fix needs a new release.
-- If trusted publishing fails, compare `npm trust list sidecanvas` against the repository and workflow filename. Check that the packed manifest's repository URL matches `Stormix/sidecanvas` and the OIDC permission is enabled on the publish job.
+- If trusted publishing fails, compare `npm trust list sidecanvas` against the repository and workflow filename. Check that the packed manifest's repository URL matches `stormixlabs/sidecanvas` and the OIDC permission is enabled on the publish job.
 - If a broken version reaches npm, release a patch. When appropriate, warn users with `npm deprecate sidecanvas@X.Y.Z "Reason and fixed version"`.

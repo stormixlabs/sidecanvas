@@ -17,11 +17,11 @@ What differs between agents is how the agent gets woken when you press Send. The
 ### Claude Code: plugin (recommended)
 
 ```
-/plugin marketplace add Stormix/sidecanvas
+/plugin marketplace add stormixlabs/sidecanvas
 /plugin install sidecanvas@sidecanvas
 ```
 
-Or from a shell: `claude plugin marketplace add Stormix/sidecanvas`, then `claude plugin install sidecanvas@sidecanvas`.
+Or from a shell: `claude plugin marketplace add stormixlabs/sidecanvas`, then `claude plugin install sidecanvas@sidecanvas`.
 
 The plugin provides three things:
 

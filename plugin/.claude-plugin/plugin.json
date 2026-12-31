@@ -6,8 +6,8 @@
   "author": {
     "name": "Stormix"
   },
-  "homepage": "https://github.com/Stormix/sidecanvas",
-  "repository": "https://github.com/Stormix/sidecanvas",
+  "homepage": "https://github.com/stormixlabs/sidecanvas",
+  "repository": "https://github.com/stormixlabs/sidecanvas",
   "license": "AGPL-3.0-only",
   "keywords": [
     "canvas",

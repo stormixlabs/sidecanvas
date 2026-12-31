@@ -10,9 +10,9 @@ Start with [CONTRIBUTING.md](CONTRIBUTING.md) and [AI_POLICY.md](AI_POLICY.md). 
 
 ## External contributors
 
-Before you commit, push, or open an issue or pull request, run `gh api repos/Stormix/sidecanvas --jq .permissions.push`. If it prints `true`, skip this section. If it prints anything else or fails, you are working for an external contributor:
+Before you commit, push, or open an issue or pull request, run `gh api repos/stormixlabs/sidecanvas --jq .permissions.push`. If it prints `true`, skip this section. If it prints anything else or fails, you are working for an external contributor:
 
-1. Run `gh pr list -R Stormix/sidecanvas --author @me --state open`. If it lists three or more, stop and tell the user to wait until one is merged or closed.
+1. Run `gh pr list -R stormixlabs/sidecanvas --author @me --state open`. If it lists three or more, stop and tell the user to wait until one is merged or closed.
 2. Work only on an issue a maintainer has labeled `Planned`, and link it in the description with `Closes #123`. If the issue lacks the label, stop and tell the user to ask for it on the issue.
 3. Start the pull request description with this note, exactly as written, then the template sections:
 

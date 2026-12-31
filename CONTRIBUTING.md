@@ -5,8 +5,8 @@ You can help by reproducing a bug, testing an open pull request, improving an ex
 ## Before you start
 
 - **Security reports** belong in a [private report](SECURITY.md). Keep credentials, private board content and unredacted logs out of public threads.
-- **Bugs** start with a problem you observed. Search [existing issues](https://github.com/Stormix/sidecanvas/issues) and [open pull requests](https://github.com/Stormix/sidecanvas/pulls). If someone is working on it, add your reproduction steps or verification results there. Otherwise use the [bug report form](https://github.com/Stormix/sidecanvas/issues/new?template=bug-report.yml).
-- **New behavior** starts with a [feature request](https://github.com/Stormix/sidecanvas/issues/new?template=feature-request.yml). Describe the task and where the current workflow gets in the way. Wait for maintainer agreement before building a new feature, a broad refactor or a dependency change.
+- **Bugs** start with a problem you observed. Search [existing issues](https://github.com/stormixlabs/sidecanvas/issues) and [open pull requests](https://github.com/stormixlabs/sidecanvas/pulls). If someone is working on it, add your reproduction steps or verification results there. Otherwise use the [bug report form](https://github.com/stormixlabs/sidecanvas/issues/new?template=bug-report.yml).
+- **New behavior** starts with a [feature request](https://github.com/stormixlabs/sidecanvas/issues/new?template=feature-request.yml). Describe the task and where the current workflow gets in the way. Wait for maintainer agreement before building a new feature, a broad refactor or a dependency change.
 
 Without write access, a pull request must close an issue a maintainer has labeled `Planned`, which they add once they agree on the bug or feature. You can have three pull requests open at a time. Each one should solve one problem, including any related code, tests and documentation. A check enforces both rules.
 

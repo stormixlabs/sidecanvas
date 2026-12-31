@@ -2,7 +2,7 @@ import type { TLPageId } from "@tldraw/tlschema";
 
 export const APP_NAME = "sidecanvas";
 /** Hosted boards link here. A modified hosted deployment points it at its own source (AGPL §13). */
-export const SOURCE_URL = "https://github.com/Stormix/sidecanvas";
+export const SOURCE_URL = "https://github.com/stormixlabs/sidecanvas";
 
 /** Bumped on any breaking change to the HTTP or tab protocol. Reported by GET /api/health. */
 export const API_VERSION = 1;

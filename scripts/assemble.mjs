@@ -34,7 +34,7 @@ if (stage) {
     readFileSync(join(root, "apps/cli/package.json"), "utf8"),
   );
   // npm renders the README outside the repository. Pin its artwork to this release.
-  const artwork = `https://raw.githubusercontent.com/Stormix/sidecanvas/v${metadata.version}/apps/web/src/brand/`;
+  const artwork = `https://raw.githubusercontent.com/stormixlabs/sidecanvas/v${metadata.version}/apps/web/src/brand/`;
   const readme = readFileSync(join(root, "README.md"), "utf8");
   writeFileSync(
     join(output, "README.md"),

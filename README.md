@@ -6,7 +6,7 @@
 
   <p>A shared whiteboard for you and your coding agent. Sketch, circle and cross things out, press <b>Send</b>, and the agent answers on the board.</p>
 
-[![CI](https://github.com/Stormix/sidecanvas/actions/workflows/ci.yml/badge.svg)](https://github.com/Stormix/sidecanvas/actions/workflows/ci.yml)
+[![CI](https://github.com/stormixlabs/sidecanvas/actions/workflows/ci.yml/badge.svg)](https://github.com/stormixlabs/sidecanvas/actions/workflows/ci.yml)
 [![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-ff8fab)](./LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-7dd3fc)](./docs/reference.md#mcp-tools)
 
@@ -17,7 +17,7 @@
 Paste this into Claude Code, Codex, Cursor or any coding agent, from the repo you want a board for:
 
 ```text
-Read https://raw.githubusercontent.com/Stormix/sidecanvas/main/llms.txt and set up sidecanvas for this repo for the agent you are. Then open the board and give me its URL.
+Read https://raw.githubusercontent.com/stormixlabs/sidecanvas/main/llms.txt and set up sidecanvas for this repo for the agent you are. Then open the board and give me its URL.
 ```
 
 ## Overview
@@ -34,7 +34,7 @@ Works with Claude Code, Codex, Cursor, T3 Code and any MCP client. Inspired by [
 sidecanvas needs Node 24 or later. In Claude Code, install the plugin:
 
 ```text
-/plugin marketplace add Stormix/sidecanvas
+/plugin marketplace add stormixlabs/sidecanvas
 /plugin install sidecanvas@sidecanvas
 ```
 

@@ -2,7 +2,7 @@
 
 ## Report a vulnerability privately
 
-Email [hello@stormix.co](mailto:hello@stormix.co) with “sidecanvas security” in the subject. If GitHub shows **Report a vulnerability** in the [Security tab](https://github.com/Stormix/sidecanvas/security), you can also use that private form.
+Email [hello@stormix.co](mailto:hello@stormix.co) with “sidecanvas security” in the subject. If GitHub shows **Report a vulnerability** in the [Security tab](https://github.com/stormixlabs/sidecanvas/security), you can also use that private form.
 
 Please keep details out of public issues, discussions and pull requests while the maintainer investigates. Include the following information when available.
 
