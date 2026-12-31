@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/stormixlabs/sidecanvas/compare/v0.1.1...v0.1.2) (2026-12-31)
+
+
+### Miscellaneous Chores
+
+* release 0.1.2 from the stormixlabs org ([29c391e](https://github.com/stormixlabs/sidecanvas/commit/29c391ed4ce7acdb3c66745369755af323b8c3d1))
+
 ## [0.1.1](https://github.com/Stormix/sidecanvas/compare/v0.1.0...v0.1.1) (2026-12-18)
 
 
